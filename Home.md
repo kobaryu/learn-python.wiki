@@ -6,13 +6,13 @@ Welcome to the learn-python wiki!
 
 # 目次   
 ## **Python**  
-[windowsでの環境構築設定](https://github.com/kobaryu/learn-python/wiki/windows%E3%81%A7%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#windows%E3%81%A7%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
+[windowsでの環境構築設定(編集中)](https://github.com/kobaryu/learn-python/wiki/windows%E3%81%A7%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#windows%E3%81%A7%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
      
   
 ## **PyROOT**  
-[使用開始のための準備]()       
+[使用開始のための準備(編集中)]()       
    
 ## **OpenCV**
-[使用開始のための準備]()      
+[使用開始のための準備(編集中)]()      
    
 ## **その他**     
