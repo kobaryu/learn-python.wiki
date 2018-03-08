@@ -13,6 +13,6 @@ Welcome to the learn-python wiki!
 [使用開始のための準備(編集中)]()       
    
 ## **OpenCV**
-[使用開始のための準備(編集中)]()      
+[使用開始のための準備(編集中)](https://github.com/kobaryu/learn-python/wiki/OpenCV%E4%BD%BF%E7%94%A8%E9%96%8B%E5%A7%8B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%BA%96%E5%82%99)      
    
 ## **その他**     
