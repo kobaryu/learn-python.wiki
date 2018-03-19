@@ -8,6 +8,7 @@ Welcome to the learn-python wiki!
 ## **Python**  
 [windowsでの環境構築設定(編集中)](https://github.com/kobaryu/learn-python/wiki/windows%E3%81%A7%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#windows%E3%81%A7%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
      
+[matplotlabでの日本語の表示の仕方](https://github.com/kobaryu/learn-python/wiki/matplotlab%E3%81%A7%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E8%A1%A8%E7%A4%BA%E3%81%AE%E4%BB%95%E6%96%B9)    
   
 ## **PyROOT**  
 [使用開始のための準備(編集中)]()       
